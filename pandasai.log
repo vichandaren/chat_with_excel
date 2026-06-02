@@ -1,0 +1,191 @@
+2024-06-28 12:40:28 [INFO] Question: plot the data
+
+2024-06-28 12:40:28 [INFO] Running PandasAI with openai LLM...
+2024-06-28 12:40:28 [INFO] Prompt ID: 88d51c75-a3f0-4541-8d57-aecd9a0dc9a8
+2024-06-28 12:40:28 [INFO] Executing Pipeline: GenerateChatPipeline
+2024-06-28 12:40:28 [INFO] Executing Step 0: ValidatePipelineInput
+2024-06-28 12:40:28 [INFO] Executing Step 1: CacheLookup
+2024-06-28 12:40:28 [INFO] Executing Step 2: PromptGeneration
+2024-06-28 12:40:28 [INFO] Using prompt: <dataframe>
+dfs[0]:1x3
+Date,Complete task ,Working data
+2023-12-19,"List all the statistics parameter  (mean, mode , etc ..)",Education
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ plot the data
+
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2024-06-28 12:40:28 [INFO] Executing Step 3: CodeGenerator
+2024-06-28 12:40:29 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2024-06-28 12:40:29 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: 845c718e********************2832. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2024-06-28 12:40:35 [INFO] Question: plot the data
+
+2024-06-28 12:40:35 [INFO] Running PandasAI with openai LLM...
+2024-06-28 12:40:35 [INFO] Prompt ID: 478a0d05-a333-4a3f-9086-0c2b5b391a13
+2024-06-28 12:40:35 [INFO] Executing Pipeline: GenerateChatPipeline
+2024-06-28 12:40:35 [INFO] Executing Step 0: ValidatePipelineInput
+2024-06-28 12:40:35 [INFO] Executing Step 1: CacheLookup
+2024-06-28 12:40:35 [INFO] Executing Step 2: PromptGeneration
+2024-06-28 12:40:35 [INFO] Using prompt: <dataframe>
+dfs[0]:1x3
+Date,Complete task ,Working data
+2023-12-19,"List all the statistics parameter  (mean, mode , etc ..)",Education
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ plot the data
+
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2024-06-28 12:40:35 [INFO] Executing Step 3: CodeGenerator
+2024-06-28 12:40:36 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2024-06-28 12:40:36 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: 845c718e********************2832. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2024-06-28 12:40:37 [INFO] Question: plot the data
+
+2024-06-28 12:40:37 [INFO] Running PandasAI with openai LLM...
+2024-06-28 12:40:37 [INFO] Prompt ID: f776a32b-25ea-4612-b6cf-27d708974272
+2024-06-28 12:40:37 [INFO] Executing Pipeline: GenerateChatPipeline
+2024-06-28 12:40:37 [INFO] Executing Step 0: ValidatePipelineInput
+2024-06-28 12:40:37 [INFO] Executing Step 1: CacheLookup
+2024-06-28 12:40:37 [INFO] Executing Step 2: PromptGeneration
+2024-06-28 12:40:37 [INFO] Using prompt: <dataframe>
+dfs[0]:1x3
+Date,Complete task ,Working data
+2023-12-19,"List all the statistics parameter  (mean, mode , etc ..)",Education
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ plot the data
+
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2024-06-28 12:40:37 [INFO] Executing Step 3: CodeGenerator
+2024-06-28 12:40:37 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2024-06-28 12:40:37 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: 845c718e********************2832. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2024-06-28 12:42:07 [INFO] Question: how many are complete
+
+2024-06-28 12:42:07 [INFO] Running PandasAI with openai LLM...
+2024-06-28 12:42:07 [INFO] Prompt ID: 49c7ca73-486e-41e5-abc3-f14d5521dc29
+2024-06-28 12:42:07 [INFO] Executing Pipeline: GenerateChatPipeline
+2024-06-28 12:42:07 [INFO] Executing Step 0: ValidatePipelineInput
+2024-06-28 12:42:07 [INFO] Executing Step 1: CacheLookup
+2024-06-28 12:42:07 [INFO] Executing Step 2: PromptGeneration
+2024-06-28 12:42:07 [INFO] Using prompt: <dataframe>
+dfs[0]:28x5
+S.no,Name ,Certificate Number,Refund Amount,Amount Recevied
+,Surrendhar,,5664.0,
+1.0,,3612BE-7CD23E,,Yes
+21.0,Karthick G,C3EFEA-8BXB06,1416.0,Yes
+</dataframe>
+
+
+
+
+Update this initial code:
+```python
+# TODO: import the required dependencies
+import pandas as pd
+
+# Write code here
+
+# Declare result var: 
+type (possible values "string", "number", "dataframe", "plot"). Examples: { "type": "string", "value": f"The highest salary is {highest_salary}." } or { "type": "number", "value": 125 } or { "type": "dataframe", "value": pd.DataFrame({...}) } or { "type": "plot", "value": "temp_chart.png" }
+
+```
+
+
+
+### QUERY
+ how many are complete
+
+
+Variable `dfs: list[pd.DataFrame]` is already declared.
+
+At the end, declare "result" variable as a dictionary of type and value.
+
+If you are asked to plot a chart, use "matplotlib" for charts, save as png.
+
+
+Generate python code and return full updated code:
+2024-06-28 12:42:07 [INFO] Executing Step 3: CodeGenerator
+2024-06-28 12:42:07 [INFO] HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2024-06-28 12:42:07 [ERROR] Pipeline failed on step 3: Error code: 401 - {'error': {'message': 'Incorrect API key provided: 845c718e********************2832. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2024-06-28 14:32:40 [INFO] HTTP Request: POST https://ai-test-gpt4o.openai.azure.com//openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2024-06-28 14:33:05 [INFO] HTTP Request: POST https://ai-test-gpt4o.openai.azure.com//openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2024-06-28 14:33:47 [INFO] HTTP Request: POST https://ai-test-gpt4o.openai.azure.com//openai/deployments/gpt-4o/chat/completions?api-version=2024-02-15-preview "HTTP/1.1 200 OK"
+2024-07-05 18:14:03 [INFO] Question: how many data are there in?
+2025-02-23 10:41:12 [INFO] Question: Give the total count of delayed projects in salem 
